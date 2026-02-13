@@ -31,7 +31,7 @@ A modern, privacy-focused pastebin alternative with end-to-end encryption capabi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/parjanyamodi/pastecloak.git
+   git clone https://github.com/noelregis718/pastecloak.git
    cd pastecloak
    ```
 
@@ -208,7 +208,7 @@ docker run -d \
 
 3. **Clone and configure**
    ```bash
-   git clone https://github.com/parjanyamodi/pastecloak.git
+   git clone https://github.com/noelregis718/pastecloak.git
    cd pastecloak
    pnpm install
    
@@ -371,4 +371,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by [Parjanya Modi](https://github.com/parjanyamodi)**
+**Made with ❤️ by [Noel Regis](https://github.com/noelregis718)**

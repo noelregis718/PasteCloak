@@ -2,6 +2,8 @@
   "name": "pastecloak",
   "version": "0.1.0",
   "private": true,
+  "author": "Noel Regis <noelregis718@gmail.com>",
+  "repository": "https://github.com/noelregis718/pastecloak",
   "scripts": {
     "dev": "turbo dev",
     "build": "turbo build",
